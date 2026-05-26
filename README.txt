@@ -1,0 +1,1 @@
+Open index.html. On iPhone use Share > Add to Home Screen. Put a ruler beside the freckle before every photo. Export backups regularly. This is not a diagnosis tool; seek GP/dermatology advice for rapid change, bleeding, repeated crusting, pain, irregular borders, multiple colours or growth.
